@@ -29,3 +29,4 @@
 - 2026-08-25: Honda's humanoid robot program ran in total secrecy from 1986 until December 1996, when the human-sized P2 stunned robotics researchers by walking out dynamically balanced — the lineage that led to ASIMO.
 - 2026-08-26: Harold Cohen's AARON (begun 1973) — the longest-running AI project, a painting program Cohen developed for 40+ years until 2016, exhibited at the Tate and SFMOMA, drawing live on plotters in galleries.
 - 2026-09-02: Google Brain's 2012 "cat neuron" — 16,000 CPU cores watching 10M unlabeled YouTube stills spontaneously learned a neuron that fires at cats; NYT headline: "How Many Computers to Identify a Cat? 16,000."
+- 2026-09-03: Netflix Prize (Sept 21, 2009) — BellKor's Pragmatic Chaos and The Ensemble tied on the final test set; BellKor won the $1M by submitting 20 minutes earlier, and Netflix never deployed the winning ensemble (engineering cost, pivot to streaming).
