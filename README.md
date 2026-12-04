@@ -6,6 +6,7 @@ publishes it to **GitHub**, and **emails** it to you.
 
 ## Latest issues
 
+- [December 4, 2026 — Issue No. 28](2026-12-04-ai-news.md)
 - [September 4, 2026 — Issue No. 27](2026-09-04-ai-news.md)
 - [September 3, 2026 — Issue No. 26](2026-09-03-ai-news.md)
 - [September 2, 2026 — Issue No. 25](2026-09-02-ai-news.md)

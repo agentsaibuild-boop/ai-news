@@ -31,3 +31,4 @@
 - 2026-09-02: Google Brain's 2012 "cat neuron" — 16,000 CPU cores watching 10M unlabeled YouTube stills spontaneously learned a neuron that fires at cats; NYT headline: "How Many Computers to Identify a Cat? 16,000."
 - 2026-09-03: Netflix Prize (Sept 21, 2009) — BellKor's Pragmatic Chaos and The Ensemble tied on the final test set; BellKor won the $1M by submitting 20 minutes earlier, and Netflix never deployed the winning ensemble (engineering cost, pivot to streaming).
 - 2026-09-04: First DARPA Grand Challenge (March 13, 2004) — 15 driverless vehicles, none finished the ~142-mile Mojave course; CMU's Sandstorm went furthest at 7.4 miles before high-centering on a berm; five finished in 2005.
+- 2026-12-04: Bell Labs' "Audrey" (1952, Davis, Biddulph & Balashek) — the first speech recognizer; understood only the spoken digits 0–9, filled a six-foot relay rack, and hit 97–99% accuracy only when tuned to a single speaker.
